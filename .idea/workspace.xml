@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="39842fb5-2777-4bdf-bc1a-431ac60c6488" name="Changes" comment="merge">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_13_11_2024_21_34_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_13_11_2024_21_34__Changes_.xml" beforeDir="false" />
+    <list default="true" id="39842fb5-2777-4bdf-bc1a-431ac60c6488" name="Changes" comment="k6 tests and env files and .gitignore">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k6-tests/setup/loginAndGetToken.js" beforeDir="false" afterPath="$PROJECT_DIR$/k6-tests/setup/loginAndGetToken.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/k6-tests/tests/load-test.js" beforeDir="false" afterPath="$PROJECT_DIR$/k6-tests/tests/load-test.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,6 +51,12 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;LeHoangNhatMinh14&quot;
+  }
+}</component>
   <component name="GitLabMergeRequestFiltersHistory">{
   &quot;lastFilter&quot;: {
     &quot;state&quot;: &quot;OPENED&quot;,
@@ -70,67 +73,76 @@
     &quot;second&quot;: &quot;5acadeab-d7cf-4b8a-9c96-5205d2249fdf&quot;
   }
 }</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/LeHoangNhatMinh14/office-reservation-system.git&quot;,
+    &quot;accountId&quot;: &quot;f2ec664c-d8b3-4842-9aa6-434b2674ff77&quot;
+  }
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/office-reservation-api/src/main/resources/application.properties" root0="SKIP_INSPECTION" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.107431641822643" />
-      <entry key="MS500" value="4.273182444521918" />
-      <entry key="S2" value="11.55188444812137" />
-      <entry key="S5" value="14.971325863577206" />
-      <entry key="S10" value="16.39749812985753" />
-      <entry key="S30" value="17.444808881750387" />
-      <entry key="S60" value="17.71968126561845" />
-      <entry key="M2" value="17.859152472873156" />
-      <entry key="M5" value="17.94349565321715" />
-      <entry key="M10" value="17.975941801560733" />
-      <entry key="M15" value="18.0554302002359" />
-      <entry key="M30" value="19.297727086702675" />
-      <entry key="H1" value="23.478409299349188" />
-      <entry key="H2" value="29.227596936867847" />
-      <entry key="H4" value="34.070191987798495" />
-      <entry key="D1" value="39.66596708610901" />
-      <entry key="W1" value="40.8045105761064" />
+      <entry key="MS100" value="1.000004381936474" />
+      <entry key="MS500" value="1.0848383183901806" />
+      <entry key="S2" value="1.6313707303531209" />
+      <entry key="S5" value="2.3889768029453196" />
+      <entry key="S10" value="3.305926128534972" />
+      <entry key="S30" value="5.2019987447321805" />
+      <entry key="S60" value="6.680494441659455" />
+      <entry key="M2" value="7.98375953851473" />
+      <entry key="M5" value="9.310454209160786" />
+      <entry key="M10" value="12.354247616999826" />
+      <entry key="M15" value="16.742420791444985" />
+      <entry key="M30" value="28.628810138331193" />
+      <entry key="H1" value="42.78450928065489" />
+      <entry key="H2" value="58.32438436061437" />
+      <entry key="H4" value="73.91848730241344" />
+      <entry key="D1" value="97.3494534584414" />
+      <entry key="W1" value="102.9972527316091" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="3.6900161520437605E-33" />
+      <entry key="MS500" value="3.283871884270731E-7" />
+      <entry key="S2" value="0.031045742735015563" />
+      <entry key="S5" value="0.398111209054864" />
+      <entry key="S10" value="1.035813882545353" />
+      <entry key="S30" value="2.07455988930068" />
+      <entry key="S60" value="2.4899042233753295" />
+      <entry key="M2" value="2.7317303443060057" />
+      <entry key="M5" value="2.88968428461936" />
+      <entry key="M10" value="2.9631010635289816" />
+      <entry key="M15" value="3.0338419101722276" />
+      <entry key="M30" value="3.2481579470904474" />
+      <entry key="H1" value="3.5072490674520664" />
+      <entry key="H2" value="3.714079161673751" />
+      <entry key="H4" value="3.8454578381470528" />
+      <entry key="D1" value="3.9724665346240218" />
+      <entry key="W1" value="3.996020771190589" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0843381628775173" />
-      <entry key="MS500" value="4.251964509793882" />
-      <entry key="S2" value="11.536096739719108" />
-      <entry key="S5" value="14.962997435256426" />
-      <entry key="S10" value="16.392912471269664" />
-      <entry key="S30" value="17.443177026247252" />
-      <entry key="S60" value="17.71885177325278" />
-      <entry key="M2" value="17.858734284703257" />
-      <entry key="M5" value="17.94332754523794" />
-      <entry key="M10" value="17.97585749078411" />
-      <entry key="M15" value="18.055372663949036" />
-      <entry key="M30" value="19.29768689625325" />
-      <entry key="H1" value="23.478369895352284" />
-      <entry key="H2" value="29.227563955725568" />
-      <entry key="H4" value="34.070169905052126" />
-      <entry key="D1" value="39.66596232874558" />
-      <entry key="W1" value="40.804509865182716" />
+      <entry key="MS100" value="2.7277520149866395E-4" />
+      <entry key="MS500" value="0.20109535122960112" />
+      <entry key="S2" value="1.0558450144044764" />
+      <entry key="S5" value="2.342635462672644" />
+      <entry key="S10" value="3.994914395158189" />
+      <entry key="S30" value="7.096589307302742" />
+      <entry key="S60" value="9.06755481256615" />
+      <entry key="M2" value="10.660307749074745" />
+      <entry key="M5" value="12.177074912413833" />
+      <entry key="M10" value="15.3055519903043" />
+      <entry key="M15" value="19.76820406015544" />
+      <entry key="M30" value="31.87264091569589" />
+      <entry key="H1" value="46.28941329894876" />
+      <entry key="H2" value="62.03721258712103" />
+      <entry key="H4" value="77.76329016689625" />
+      <entry key="D1" value="101.32180485030304" />
+      <entry key="W1" value="106.99325686692069" />
     </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
@@ -140,30 +152,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Docker.Run application.executor": "Run",
-    "Gradle.Build office-reservation-api.executor": "Run",
-    "Remote JVM Debug.Unnamed.executor": "Debug",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.OfficeReservationSystemApplication.executor": "Run",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Admin/Desktop/Individual/office-reservation-system",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Docker.Run application.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build office-reservation-api.executor&quot;: &quot;Run&quot;,
+    &quot;Remote JVM Debug.Unnamed.executor&quot;: &quot;Debug&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.OfficeReservationSystemApplication.executor&quot;: &quot;Run&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/work/office-reservation-system/k6-tests&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\work\office-reservation-system\k6-tests" />
+    </key>
+  </component>
   <component name="RunManager" selected="Remote JVM Debug.Unnamed">
     <configuration name="Unnamed" type="Remote" nameIsGenerated="true">
       <module name="nl.fontys.s3.office-reservation-system.main" />
@@ -205,7 +223,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -275,7 +293,9 @@
     <MESSAGE value="idk workspace.xml" />
     <MESSAGE value="Merge branch 'dev' of https://git.fhict.nl/I506501/office-reservation-system into dev" />
     <MESSAGE value="merge" />
-    <option name="LAST_COMMIT_MESSAGE" value="merge" />
+    <MESSAGE value="Updated docker-compose.yml" />
+    <MESSAGE value="k6 tests and env files and .gitignore" />
+    <option name="LAST_COMMIT_MESSAGE" value="k6 tests and env files and .gitignore" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -295,35 +315,10 @@
           <line>23</line>
           <option name="timeStamp" value="5" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/business/UserServiceImpl.java</url>
-          <line>26</line>
-          <option name="timeStamp" value="6" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/business/UserServiceImpl.java</url>
-          <line>28</line>
-          <option name="timeStamp" value="7" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/business/UserServiceImpl.java</url>
-          <line>29</line>
-          <option name="timeStamp" value="8" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/business/UserServiceImpl.java</url>
-          <line>32</line>
-          <option name="timeStamp" value="9" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/business/UserServiceImpl.java</url>
-          <line>33</line>
-          <option name="timeStamp" value="10" />
-        </line-breakpoint>
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/office-reservation-api/src/main/java/nl/fontys/s3/officereservationsystem/controller/UserController.java</url>
           <line>21</line>
-          <properties class="nl.fontys.s3.officereservationsystem.controller.UserController" method="createUser">
+          <properties class="nl.fontys.s3.officereservationsystem.controller.UserController">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>

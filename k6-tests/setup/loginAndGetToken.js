@@ -1,4 +1,4 @@
-import { check } from 'k6';
+
 
 export function loginAndGetToken() {
   const loginBody = JSON.stringify({
