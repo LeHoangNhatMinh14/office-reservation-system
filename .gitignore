@@ -1,0 +1,34 @@
+# --- Secrets: never commit these ---
+.env
+.env.*
+!.env.example
+
+# --- Gradle ---
+.gradle/
+build/
+HELP.md
+
+# --- IntelliJ ---
+.idea/
+out/
+*.iml
+*.ipr
+*.iws
+
+# --- Frontend (React / Vite) ---
+node_modules/
+dist/
+*.local
+npm-debug.log*
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- k6 run outputs (raw exports and dashboards are noisy) ---
+# Use "git add -f <file>" for any single result you do want to keep.
+k6-tests/results/
