@@ -1,4 +1,7 @@
+import http from 'k6/http';
+import { BASE_URL, LOGIN_EMAIL, LOGIN_PASSWORD } from './config.js';
 
+const LOGIN_URL = BASE_URL + '/tokens';
 
 export function loginAndGetToken() {
   const loginBody = JSON.stringify({

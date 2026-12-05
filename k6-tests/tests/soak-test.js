@@ -1,5 +1,5 @@
-import { sleep } from 'k6';
-import { loginAndGetToken, requestRooms } from '../setup';
+import { loginAndGetToken } from '../setup/loginAndGetToken.js';
+import { requestRooms } from '../setup/requestRooms.js';
 
 export const options = {
   stages: [

@@ -1,3 +1,9 @@
+import http from 'k6/http';
+import { check } from 'k6';
+import { BASE_URL } from './config.js';
+
+const ROOMS_URL = BASE_URL + '/rooms';
+
 function getRooms(response) {
   if (response.status !== 200) {
     return null;
@@ -72,9 +78,9 @@ function everyRoomHasTablesList(response) {
 }
 
 
-export function requestRooms(data) {
+export function requestRooms(token) {
   const params = {
-    headers: { Authorization: 'Bearer ' + data.token },
+    headers: { Authorization: 'Bearer ' + token },
     tags: { name: 'rooms' },
   };
 
