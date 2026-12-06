@@ -19,6 +19,8 @@ param(
 
     [switch]$Grafana,
 
+    [int]$Vus = 0,
+
     [string[]]$K6Arguments = @()
 )
 
@@ -28,6 +30,12 @@ $rootFolder = Resolve-Path (Join-Path $PSScriptRoot "..")
 Set-Location $rootFolder
 
 $envFile = Join-Path $rootFolder ".env"
+# -Vus sets the number of virtual users for this run only (the test reads VUS).
+if ($Vus -gt 0) {
+    $env:VUS = "$Vus"
+} else {
+    Remove-Item Env:VUS -ErrorAction SilentlyContinue
+}
 
 if (-not (Test-Path $envFile)) {
     throw "Missing .env file. Copy .env.example to .env and fill in the values."

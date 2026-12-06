@@ -2,10 +2,11 @@ import { sleep } from 'k6';
 import { loginAndGetToken } from '../setup/loginAndGetToken.js';
 import { requestRooms } from '../setup/requestRooms.js';
 
+const VUS = Number(__ENV.VUS || 5);
 export const options = {
   stages: [
-    { duration: '10s', target: 5 },
-    { duration: '30s', target: 5 },
+    { duration: '10s', target: VUS },
+    { duration: '30s', target: VUS  },
     { duration: '5s', target: 0 },
   ],
   thresholds: {
