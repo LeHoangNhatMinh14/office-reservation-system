@@ -1,0 +1,66 @@
+name: k6 performance tests
+
+on:
+  workflow_dispatch:
+
+jobs:
+  k6:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Install k6
+        uses: grafana/setup-k6-action@v1
+        with:
+          k6-version: 'PUT-YOUR-LOCAL-VERSION-HERE'
+
+      - name: Create the k6 settings file
+        env:
+          LOGIN_EMAIL: ${{ secrets.LOGIN_EMAIL }}
+          LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+        run: |
+          echo "BASE_URL=http://localhost:8080" >> k6-tests/.env
+          echo "LOGIN_EMAIL=$LOGIN_EMAIL" >> k6-tests/.env
+          echo "LOGIN_PASSWORD=$LOGIN_PASSWORD" >> k6-tests/.env
+
+      - name: Start the database and backend
+        run: docker compose up -d --build backend db
+
+      - name: Wait until the login works
+        env:
+          LOGIN_EMAIL: ${{ secrets.LOGIN_EMAIL }}
+          LOGIN_PASSWORD: ${{ secrets.LOGIN_PASSWORD }}
+        run: |
+          for attempt in $(seq 1 30); do
+            status=$(curl --silent --output /dev/null --write-out "%{http_code}" \
+              --request POST http://localhost:8080/tokens \
+              --header "Content-Type: application/json" \
+              --data "{\"email\":\"$LOGIN_EMAIL\",\"password\":\"$LOGIN_PASSWORD\"}" || true)
+            echo "Attempt $attempt: login returned $status"
+            if [ "$status" = "201" ]; then
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "The backend never accepted the login."
+          exit 1
+
+      - name: Seed the extra rooms
+        shell: pwsh
+        run: ./k6-tests/scripts/run-k6.ps1 setup/seeding.js
+
+      - name: Run the load test
+        shell: pwsh
+        run: ./k6-tests/scripts/run-k6.ps1 tests/load-test.js -RunName "ci-${{ github.run_number }}"
+
+      - name: Upload the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k6-results
+          path: k6-tests/results/
+
+      - name: Show the backend log when something failed
+        if: failure()
+        run: docker compose logs backend
