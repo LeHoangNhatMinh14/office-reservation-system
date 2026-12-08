@@ -13,7 +13,7 @@ jobs:
       - name: Install k6
         uses: grafana/setup-k6-action@v1
         with:
-          k6-version: 'PUT-YOUR-LOCAL-VERSION-HERE'
+          k6-version: 'v2.3.0'
 
       - name: Create the k6 settings file
         env:
